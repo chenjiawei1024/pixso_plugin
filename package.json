@@ -1,0 +1,15 @@
+{
+  "name": "swift-code-admin",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:ui": "cd ui && pnpm run build",
+    "build:plugin": "cd plugin && pnpm run build",
+    "start:server": "cd server && pnpm run start",
+    "start": "pnpm run build:ui && pnpm run build:plugin && pnpm run start:server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

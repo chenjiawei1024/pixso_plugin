@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree /f /a e:projectwork-teamswift-code-admin)",
+      "Bash(tree src -L 3 -I node_modules)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

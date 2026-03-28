@@ -1,0 +1,7 @@
+{
+  "id": "swift-code-pixso",
+  "name": "swift-code-ai",
+  "ui": "dist/ui.html",
+  "main": "dist/main.js",
+  "editorType": ["dev", "pixso"]
+}
